@@ -2,7 +2,7 @@
  "season": "2026/27",
  "league": "1. liga A",
  "klub": "Sedmá rota Praha",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "rozpis": [
   {
    "k": 1,
@@ -429,7 +429,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 208,
-     "turnaje": 25000,
+     "turnaje": 26900,
      "lkh_n": 70.8,
      "leg_n": 92,
      "zap_n": 36
@@ -462,7 +462,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 217,
-     "turnaje": 18800,
+     "turnaje": 19200,
      "lkh_n": 39.5,
      "leg_n": 80,
      "zap_n": 34
@@ -566,7 +566,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 129,
-     "turnaje": 12950,
+     "turnaje": 13650,
      "lkh_n": 56.6,
      "leg_n": 38,
      "zap_n": 15
@@ -623,7 +623,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 136,
-     "turnaje": 14400,
+     "turnaje": 16500,
      "lkh_n": 67.1,
      "leg_n": 41,
      "zap_n": 16
@@ -634,7 +634,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 183,
-     "turnaje": 15850,
+     "turnaje": 17150,
      "lkh_n": 50.5,
      "leg_n": 55,
      "zap_n": 22
@@ -722,7 +722,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 145,
-     "turnaje": 9150,
+     "turnaje": 10050,
      "lkh_n": 18.8,
      "leg_n": 57,
      "zap_n": 24
@@ -790,7 +790,7 @@
      "kat": "C",
      "liga": "2. liga B",
      "legy": 223,
-     "turnaje": 18800,
+     "turnaje": 19500,
      "lkh_n": 62.0,
      "leg_n": 87,
      "zap_n": 36
@@ -1293,7 +1293,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 206,
-     "turnaje": 18850,
+     "turnaje": 19950,
      "lkh_n": 60.0,
      "leg_n": 87,
      "zap_n": 36
@@ -1304,7 +1304,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 227,
-     "turnaje": 2900,
+     "turnaje": 4400,
      "lkh_n": 61.7,
      "leg_n": 58,
      "zap_n": 24
@@ -1326,7 +1326,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 54,
-     "turnaje": 8200,
+     "turnaje": 8700,
      "lkh_n": 33.6,
      "leg_n": 80,
      "zap_n": 33
@@ -1337,7 +1337,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 184,
-     "turnaje": null,
+     "turnaje": 1700,
      "lkh_n": 25.3,
      "leg_n": 30,
      "zap_n": 12
@@ -1370,7 +1370,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 4,
-     "turnaje": 2050,
+     "turnaje": 2750,
      "lkh_n": null,
      "leg_n": null,
      "zap_n": null
@@ -1429,7 +1429,7 @@
      "kat": "C",
      "liga": "2. liga C",
      "legy": 60,
-     "turnaje": 5200,
+     "turnaje": 5700,
      "lkh_n": 35.8,
      "leg_n": 36,
      "zap_n": 14
@@ -1541,7 +1541,7 @@
      "kat": "D",
      "liga": "3. liga B",
      "legy": 116,
-     "turnaje": 24500,
+     "turnaje": 26400,
      "lkh_n": 54.6,
      "leg_n": 28,
      "zap_n": 12
@@ -1631,7 +1631,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 174,
-     "turnaje": 22200,
+     "turnaje": 23100,
      "lkh_n": 65.2,
      "leg_n": 87,
      "zap_n": 36
