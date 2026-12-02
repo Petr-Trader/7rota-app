@@ -2,7 +2,7 @@
  "season": "2026/27",
  "league": "1. liga A",
  "klub": "Sedmá rota Praha",
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "rozpis": [
   {
    "k": 1,
@@ -340,7 +340,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 165,
-     "turnaje": 31600,
+     "turnaje": 32550,
      "lkh_n": 60.8,
      "leg_n": 64,
      "zap_n": 26
@@ -593,7 +593,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 188,
-     "turnaje": 26750,
+     "turnaje": 26850,
      "lkh_n": 100.6,
      "leg_n": 67,
      "zap_n": 30
@@ -637,7 +637,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 183,
-     "turnaje": 17150,
+     "turnaje": 17850,
      "lkh_n": 54.0,
      "leg_n": 60,
      "zap_n": 24
@@ -692,7 +692,7 @@
      "kat": "D",
      "liga": "3. liga L",
      "legy": 87,
-     "turnaje": 11800,
+     "turnaje": 12650,
      "lkh_n": 10.0,
      "leg_n": 5,
      "zap_n": 2
@@ -703,7 +703,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 207,
-     "turnaje": 27200,
+     "turnaje": 28050,
      "lkh_n": 46.3,
      "leg_n": 84,
      "zap_n": 35
@@ -794,7 +794,7 @@
      "liga": "2. liga B",
      "legy": 223,
      "turnaje": 19500,
-     "lkh_n": 63.7,
+     "lkh_n": 64.9,
      "leg_n": 97,
      "zap_n": 40
     },
@@ -816,7 +816,7 @@
      "liga": "2. liga B",
      "legy": 205,
      "turnaje": 1750,
-     "lkh_n": 62.7,
+     "lkh_n": 61.3,
      "leg_n": 89,
      "zap_n": 35
     },
@@ -1400,7 +1400,7 @@
      "liga": "2. liga C",
      "legy": 213,
      "turnaje": 350,
-     "lkh_n": 69.5,
+     "lkh_n": 70.8,
      "leg_n": 91,
      "zap_n": 40
     },
@@ -1465,7 +1465,7 @@
      "kat": "C",
      "liga": "2. liga C",
      "legy": 65,
-     "turnaje": 9550,
+     "turnaje": 10100,
      "lkh_n": 27.5,
      "leg_n": 48,
      "zap_n": 20
@@ -1487,8 +1487,8 @@
      "kat": null,
      "liga": null,
      "legy": null,
-     "turnaje": 10300,
-     "lkh_n": 22.2,
+     "turnaje": 10650,
+     "lkh_n": 8.9,
      "leg_n": 9,
      "zap_n": 4
     }
