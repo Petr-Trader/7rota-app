@@ -24,7 +24,7 @@
     "A": 24,
     "B": 24
   },
-  "liga_zapasu_n": 10,
+  "liga_zapasu_n": 11,
   "players": [
     {
       "jmeno": "Bajtek Jindřich",
@@ -70,9 +70,9 @@
       "hral": 19,
       "utkani_n": 0,
       "hral_n": 0,
-      "lkh_n": 60.8,
-      "leg_n": 64,
-      "zap_n": 26
+      "lkh_n": 64.2,
+      "leg_n": 74,
+      "zap_n": 30
     },
     {
       "jmeno": "Majerčin David",
@@ -118,9 +118,9 @@
       "hral": 10,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 45.3,
-      "leg_n": 77,
-      "zap_n": 32
+      "lkh_n": 45.1,
+      "leg_n": 83,
+      "zap_n": 34
     },
     {
       "jmeno": "Schraml Petr",
@@ -258,9 +258,9 @@
       "hral": 24,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 38.5,
-      "leg_n": 74,
-      "zap_n": 30
+      "lkh_n": 40.9,
+      "leg_n": 79,
+      "zap_n": 32
     },
     {
       "jmeno": "Zbořil Karel",
@@ -306,9 +306,9 @@
       "hral": 16,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 60.2,
-      "leg_n": 56,
-      "zap_n": 23
+      "lkh_n": 59.1,
+      "leg_n": 66,
+      "zap_n": 27
     },
     {
       "jmeno": "Hamšík Robert",
@@ -350,9 +350,9 @@
       "hral": 24,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 44.2,
-      "leg_n": 24,
-      "zap_n": 10
+      "lkh_n": 39.3,
+      "leg_n": 28,
+      "zap_n": 12
     },
     {
       "jmeno": "Krykorka Milan",
@@ -398,9 +398,9 @@
       "hral": 0,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 48.8,
-      "leg_n": 8,
-      "zap_n": 4
+      "lkh_n": 34.6,
+      "leg_n": 13,
+      "zap_n": 6
     }
   ]
 }
