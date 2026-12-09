@@ -2,7 +2,7 @@
  "season": "2026/27",
  "league": "1. liga A",
  "klub": "Sedmá rota Praha",
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "rozpis": [
   {
    "k": 1,
@@ -597,9 +597,9 @@
      "liga": "1. liga A",
      "legy": 188,
      "turnaje": 28450,
-     "lkh_n": 100.6,
-     "leg_n": 67,
-     "zap_n": 30
+     "lkh_n": 100.4,
+     "leg_n": 76,
+     "zap_n": 34
     },
     {
      "jmeno": "Nemeš Jan",
@@ -608,9 +608,9 @@
      "liga": "2. liga C",
      "legy": 183,
      "turnaje": 29150,
-     "lkh_n": 117.8,
-     "leg_n": 72,
-     "zap_n": 32
+     "lkh_n": 116.8,
+     "leg_n": 82,
+     "zap_n": 36
     },
     {
      "jmeno": "Linek Adam",
@@ -619,9 +619,9 @@
      "liga": "1. liga A",
      "legy": 158,
      "turnaje": 1600,
-     "lkh_n": 73.1,
-     "leg_n": 72,
-     "zap_n": 29
+     "lkh_n": 74.2,
+     "leg_n": 77,
+     "zap_n": 31
     },
     {
      "jmeno": "Bartek David",
@@ -630,9 +630,9 @@
      "liga": "1. liga A",
      "legy": 136,
      "turnaje": 17150,
-     "lkh_n": 69.6,
-     "leg_n": 51,
-     "zap_n": 20
+     "lkh_n": 67.4,
+     "leg_n": 53,
+     "zap_n": 21
     },
     {
      "jmeno": "Prokeš Radek",
@@ -641,9 +641,9 @@
      "liga": "1. liga A",
      "legy": 183,
      "turnaje": 18800,
-     "lkh_n": 54.0,
-     "leg_n": 60,
-     "zap_n": 24
+     "lkh_n": 52.6,
+     "leg_n": 66,
+     "zap_n": 27
     },
     {
      "jmeno": "Pavlát Radek",
@@ -652,9 +652,9 @@
      "liga": "1. liga A",
      "legy": 140,
      "turnaje": 600,
-     "lkh_n": 35.9,
-     "leg_n": 51,
-     "zap_n": 21
+     "lkh_n": 36.9,
+     "leg_n": 55,
+     "zap_n": 23
     },
     {
      "jmeno": "Bárta Daniel",
@@ -900,9 +900,9 @@
      "liga": "2. liga C",
      "legy": 214,
      "turnaje": 11600,
-     "lkh_n": 79.9,
-     "leg_n": 95,
-     "zap_n": 40
+     "lkh_n": 76.6,
+     "leg_n": 104,
+     "zap_n": 44
     },
     {
      "jmeno": "Stanko Jindřich",
@@ -911,9 +911,9 @@
      "liga": "2. liga C",
      "legy": 215,
      "turnaje": 12600,
-     "lkh_n": 45.2,
-     "leg_n": 80,
-     "zap_n": 31
+     "lkh_n": 44.8,
+     "leg_n": 89,
+     "zap_n": 35
     },
     {
      "jmeno": "Cirkovský Jaroslav",
@@ -922,9 +922,9 @@
      "liga": "2. liga C",
      "legy": 228,
      "turnaje": 22050,
-     "lkh_n": 56.7,
-     "leg_n": 100,
-     "zap_n": 40
+     "lkh_n": 54.6,
+     "leg_n": 104,
+     "zap_n": 42
     },
     {
      "jmeno": "Vokřálová Petra",
@@ -933,9 +933,9 @@
      "liga": "2. liga C",
      "legy": 33,
      "turnaje": 14150,
-     "lkh_n": null,
-     "leg_n": null,
-     "zap_n": null
+     "lkh_n": 34.4,
+     "leg_n": 9,
+     "zap_n": 4
     },
     {
      "jmeno": "Mayer Marián",
@@ -955,9 +955,9 @@
      "liga": "2. liga C",
      "legy": 54,
      "turnaje": null,
-     "lkh_n": 39.7,
-     "leg_n": 29,
-     "zap_n": 11
+     "lkh_n": 41.5,
+     "leg_n": 34,
+     "zap_n": 13
     },
     {
      "jmeno": "Bečvář David",

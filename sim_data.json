@@ -4,7 +4,7 @@
  "halflife": 12.0,
  "wT_default": 0.5,
  "span": "2022-2026",
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "rozpis": [
   {
    "k": 1,
@@ -578,8 +578,8 @@
      "lkh": 98.4,
      "kat": "B",
      "t": 28450,
-     "lkh_n": 100.6,
-     "leg_n": 67
+     "lkh_n": 100.4,
+     "leg_n": 76
     },
     {
      "j": "Nemeš Jan",
@@ -590,8 +590,8 @@
      "lkh": 81.0,
      "kat": "C",
      "t": 29150,
-     "lkh_n": 117.8,
-     "leg_n": 72
+     "lkh_n": 116.8,
+     "leg_n": 82
     },
     {
      "j": "Linek Adam",
@@ -602,8 +602,8 @@
      "lkh": 66.1,
      "kat": "B",
      "t": 1600,
-     "lkh_n": 73.1,
-     "leg_n": 72
+     "lkh_n": 74.2,
+     "leg_n": 77
     },
     {
      "j": "Bartek David",
@@ -614,8 +614,8 @@
      "lkh": 61.2,
      "kat": "B",
      "t": 17150,
-     "lkh_n": 69.6,
-     "leg_n": 51
+     "lkh_n": 67.4,
+     "leg_n": 53
     },
     {
      "j": "Prokeš Radek",
@@ -626,8 +626,8 @@
      "lkh": 52.1,
      "kat": "B",
      "t": 18800,
-     "lkh_n": 54.0,
-     "leg_n": 60
+     "lkh_n": 52.6,
+     "leg_n": 66
     },
     {
      "j": "Pavlát Radek",
@@ -638,8 +638,8 @@
      "lkh": 27.4,
      "kat": "B",
      "t": 600,
-     "lkh_n": 35.9,
-     "leg_n": 51
+     "lkh_n": 36.9,
+     "leg_n": 55
     },
     {
      "j": "Bárta Daniel",
@@ -881,8 +881,8 @@
      "lkh": 69.6,
      "kat": "C",
      "t": 11600,
-     "lkh_n": 79.9,
-     "leg_n": 95
+     "lkh_n": 76.6,
+     "leg_n": 104
     },
     {
      "j": "Stanko Jindřich",
@@ -893,8 +893,8 @@
      "lkh": 63.4,
      "kat": "C",
      "t": 12600,
-     "lkh_n": 45.2,
-     "leg_n": 80
+     "lkh_n": 44.8,
+     "leg_n": 89
     },
     {
      "j": "Cirkovský Jaroslav",
@@ -905,8 +905,8 @@
      "lkh": 54.4,
      "kat": "C",
      "t": 22050,
-     "lkh_n": 56.7,
-     "leg_n": 100
+     "lkh_n": 54.6,
+     "leg_n": 104
     },
     {
      "j": "Vokřálová Petra",
@@ -917,8 +917,8 @@
      "lkh": 40.9,
      "kat": "C",
      "t": 14150,
-     "lkh_n": null,
-     "leg_n": null
+     "lkh_n": 34.4,
+     "leg_n": 9
     },
     {
      "j": "Mayer Marián",
@@ -941,8 +941,8 @@
      "lkh": 35.9,
      "kat": "C",
      "t": null,
-     "lkh_n": 39.7,
-     "leg_n": 29
+     "lkh_n": 41.5,
+     "leg_n": 34
     },
     {
      "j": "Bečvář David",
