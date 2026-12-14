@@ -4,7 +4,7 @@
  "halflife": 12.0,
  "wT_default": 0.5,
  "span": "2022-2026",
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "rozpis": [
   {
    "k": 1,
@@ -427,8 +427,8 @@
      "lkh": 80.3,
      "kat": "B",
      "t": 27500,
-     "lkh_n": 71.2,
-     "leg_n": 113
+     "lkh_n": 72.6,
+     "leg_n": 123
     },
     {
      "j": "Kopač Miroslav",
@@ -439,8 +439,8 @@
      "lkh": 59.2,
      "kat": "B",
      "t": null,
-     "lkh_n": 45.4,
-     "leg_n": 111
+     "lkh_n": 47.2,
+     "leg_n": 120
     },
     {
      "j": "Semrád Filip",
@@ -451,8 +451,8 @@
      "lkh": 51.2,
      "kat": "B",
      "t": 5500,
-     "lkh_n": 55.9,
-     "leg_n": 58
+     "lkh_n": 55.6,
+     "leg_n": 68
     },
     {
      "j": "Bláha Petr",
@@ -463,8 +463,8 @@
      "lkh": 49.6,
      "kat": "B",
      "t": 19650,
-     "lkh_n": 39.9,
-     "leg_n": 100
+     "lkh_n": 39.5,
+     "leg_n": 110
     },
     {
      "j": "Novák David",
@@ -694,8 +694,8 @@
      "lkh": 48.8,
      "kat": "B",
      "t": 28600,
-     "lkh_n": 46.1,
-     "leg_n": 94
+     "lkh_n": 45.4,
+     "leg_n": 105
     },
     {
      "j": "Kopecký Jiří",
@@ -706,8 +706,8 @@
      "lkh": 48.3,
      "kat": "B",
      "t": 350,
-     "lkh_n": 45.8,
-     "leg_n": 106
+     "lkh_n": 45.6,
+     "leg_n": 115
     },
     {
      "j": "Přibyl Robert",
@@ -718,8 +718,8 @@
      "lkh": 38.3,
      "kat": "B",
      "t": 10600,
-     "lkh_n": 23.9,
-     "leg_n": 66
+     "lkh_n": 24.0,
+     "leg_n": 77
     },
     {
      "j": "Dobiášovský Petr",
@@ -742,8 +742,8 @@
      "lkh": 34.3,
      "kat": "B",
      "t": 2700,
-     "lkh_n": 18.9,
-     "leg_n": 61
+     "lkh_n": 20.0,
+     "leg_n": 71
     },
     {
      "j": "Davídek David",
@@ -783,8 +783,8 @@
      "lkh": 72.0,
      "kat": "C",
      "t": 21800,
-     "lkh_n": 64.2,
-     "leg_n": 106
+     "lkh_n": 65.7,
+     "leg_n": 117
     },
     {
      "j": "Dvořák Radek",
@@ -795,8 +795,8 @@
      "lkh": 71.9,
      "kat": "C",
      "t": 10100,
-     "lkh_n": 56.2,
-     "leg_n": 100
+     "lkh_n": 56.9,
+     "leg_n": 108
     },
     {
      "j": "Hocek Jakub",
@@ -807,8 +807,8 @@
      "lkh": 67.0,
      "kat": "C",
      "t": 1750,
-     "lkh_n": 64.2,
-     "leg_n": 100
+     "lkh_n": 65.0,
+     "leg_n": 109
     },
     {
      "j": "Vadocky Daniel",
@@ -819,8 +819,8 @@
      "lkh": 64.2,
      "kat": "C",
      "t": 21150,
-     "lkh_n": 50.4,
-     "leg_n": 73
+     "lkh_n": 51.3,
+     "leg_n": 84
     },
     {
      "j": "Bubla Martin",
@@ -831,8 +831,8 @@
      "lkh": 44.4,
      "kat": "C",
      "t": 350,
-     "lkh_n": 46.9,
-     "leg_n": 48
+     "lkh_n": 45.6,
+     "leg_n": 50
     },
     {
      "j": "Buršíková Tamara",
@@ -884,8 +884,8 @@
      "lkh": 69.6,
      "kat": "C",
      "t": 11600,
-     "lkh_n": 76.6,
-     "leg_n": 104
+     "lkh_n": 76.5,
+     "leg_n": 113
     },
     {
      "j": "Stanko Jindřich",
@@ -896,8 +896,8 @@
      "lkh": 63.4,
      "kat": "C",
      "t": 13450,
-     "lkh_n": 44.8,
-     "leg_n": 89
+     "lkh_n": 43.8,
+     "leg_n": 100
     },
     {
      "j": "Cirkovský Jaroslav",
@@ -908,8 +908,8 @@
      "lkh": 54.4,
      "kat": "C",
      "t": 22900,
-     "lkh_n": 54.6,
-     "leg_n": 104
+     "lkh_n": 53.8,
+     "leg_n": 116
     },
     {
      "j": "Vokřálová Petra",
@@ -956,8 +956,8 @@
      "lkh": 9.3,
      "kat": "C",
      "t": 3900,
-     "lkh_n": 5.0,
-     "leg_n": 2
+     "lkh_n": 16.4,
+     "leg_n": 11
     }
    ]
   },
@@ -973,8 +973,8 @@
      "lkh": 68.8,
      "kat": "C",
      "t": null,
-     "lkh_n": 58.4,
-     "leg_n": 95
+     "lkh_n": 58.5,
+     "leg_n": 106
     },
     {
      "j": "Dvořák Leoš",
@@ -985,8 +985,8 @@
      "lkh": 59.5,
      "kat": "C",
      "t": 1700,
-     "lkh_n": 34.9,
-     "leg_n": 94
+     "lkh_n": 34.7,
+     "leg_n": 103
     },
     {
      "j": "Dvořák Robert",
@@ -1009,8 +1009,8 @@
      "lkh": 52.5,
      "kat": "C",
      "t": null,
-     "lkh_n": 52.9,
-     "leg_n": 89
+     "lkh_n": 49.9,
+     "leg_n": 99
     },
     {
      "j": "Jelínek Marek",
@@ -1021,8 +1021,8 @@
      "lkh": 43.7,
      "kat": "C",
      "t": 650,
-     "lkh_n": 44.1,
-     "leg_n": 97
+     "lkh_n": 43.6,
+     "leg_n": 108
     },
     {
      "j": "Brzobohatý Jiří",
@@ -1087,7 +1087,7 @@
      "kat": "C",
      "t": null,
      "lkh_n": 71.4,
-     "leg_n": 102
+     "leg_n": 112
     },
     {
      "j": "Vopálka Martin",
@@ -1098,8 +1098,8 @@
      "lkh": 72.9,
      "kat": "C",
      "t": null,
-     "lkh_n": 60.5,
-     "leg_n": 20
+     "lkh_n": 55.3,
+     "leg_n": 30
     },
     {
      "j": "Machač Ladislav",
@@ -1122,8 +1122,8 @@
      "lkh": 47.2,
      "kat": "B",
      "t": 2100,
-     "lkh_n": 39.8,
-     "leg_n": 65
+     "lkh_n": 39.5,
+     "leg_n": 75
     },
     {
      "j": "Nečas Václav",
@@ -1134,8 +1134,8 @@
      "lkh": 44.4,
      "kat": "C",
      "t": null,
-     "lkh_n": 20.5,
-     "leg_n": 44
+     "lkh_n": 18.8,
+     "leg_n": 48
     },
     {
      "j": "Zdražil Jan",
@@ -1146,8 +1146,8 @@
      "lkh": 41.3,
      "kat": "C",
      "t": null,
-     "lkh_n": 33.0,
-     "leg_n": 60
+     "lkh_n": 33.8,
+     "leg_n": 65
     },
     {
      "j": "Hofinger Josef",
