@@ -24,7 +24,7 @@
     "A": 24,
     "B": 24
   },
-  "liga_zapasu_n": 12,
+  "liga_zapasu_n": 13,
   "players": [
     {
       "jmeno": "Bajtek Jindřich",
@@ -36,7 +36,7 @@
         ],
         "Schraml Petr": [
           17,
-          24
+          25
         ],
         "Majerčin David": [
           19,
@@ -63,16 +63,16 @@
       "kat": "B",
       "lkh": 62.6,
       "legy": 165,
-      "turnaje": 35550,
+      "turnaje": 36450,
       "bt": 0.92,
       "bt_n": 739,
       "utkani": 19,
       "hral": 19,
       "utkani_n": 0,
       "hral_n": 0,
-      "lkh_n": 64.2,
-      "leg_n": 74,
-      "zap_n": 30
+      "lkh_n": 61.3,
+      "leg_n": 78,
+      "zap_n": 32
     },
     {
       "jmeno": "Majerčin David",
@@ -118,9 +118,9 @@
       "hral": 10,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 49.6,
-      "leg_n": 94,
-      "zap_n": 38
+      "lkh_n": 49.2,
+      "leg_n": 100,
+      "zap_n": 41
     },
     {
       "jmeno": "Schraml Petr",
@@ -131,7 +131,7 @@
           12
         ],
         "Bajtek Jindřich": [
-          24,
+          25,
           17
         ],
         "Majerčin David": [
@@ -159,16 +159,16 @@
       "kat": "A",
       "lkh": 38.0,
       "legy": 97,
-      "turnaje": 21600,
+      "turnaje": 22450,
       "bt": 0.3,
       "bt_n": 392,
       "utkani": 22,
       "hral": 17,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 56.9,
-      "leg_n": 96,
-      "zap_n": 38
+      "lkh_n": 54.7,
+      "leg_n": 105,
+      "zap_n": 42
     },
     {
       "jmeno": "Procházka Lubomír",
@@ -258,9 +258,9 @@
       "hral": 24,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 42.0,
-      "leg_n": 88,
-      "zap_n": 36
+      "lkh_n": 41.9,
+      "leg_n": 93,
+      "zap_n": 38
     },
     {
       "jmeno": "Zbořil Karel",
@@ -299,16 +299,16 @@
       "kat": "D",
       "lkh": 60.6,
       "legy": 126,
-      "turnaje": 22050,
+      "turnaje": 23350,
       "bt": 0.12,
       "bt_n": 430,
       "utkani": 16,
       "hral": 16,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 60.0,
-      "leg_n": 75,
-      "zap_n": 31
+      "lkh_n": 61.8,
+      "leg_n": 83,
+      "zap_n": 35
     },
     {
       "jmeno": "Hamšík Robert",
@@ -398,9 +398,9 @@
       "hral": 0,
       "utkani_n": 1,
       "hral_n": 1,
-      "lkh_n": 34.6,
-      "leg_n": 13,
-      "zap_n": 6
+      "lkh_n": 35.6,
+      "leg_n": 16,
+      "zap_n": 7
     }
   ]
 }
