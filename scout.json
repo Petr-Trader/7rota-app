@@ -2,7 +2,7 @@
  "season": "2026/27",
  "league": "1. liga A",
  "klub": "Sedmá rota Praha",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "rozpis": [
   {
    "k": 1,
@@ -523,7 +523,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 112,
-     "turnaje": 28350,
+     "turnaje": 28450,
      "lkh_n": 53.9,
      "leg_n": 33,
      "zap_n": 13
@@ -578,7 +578,7 @@
      "kat": "B",
      "liga": "1. liga A",
      "legy": 129,
-     "turnaje": 14850,
+     "turnaje": 15100,
      "lkh_n": 60.9,
      "leg_n": 54,
      "zap_n": 21
@@ -701,7 +701,7 @@
      "kat": "D",
      "liga": "3. liga L",
      "legy": 87,
-     "turnaje": 14900,
+     "turnaje": 15550,
      "lkh_n": 21.3,
      "leg_n": 15,
      "zap_n": 6
@@ -824,7 +824,7 @@
      "kat": "C",
      "liga": "2. liga B",
      "legy": 205,
-     "turnaje": 1750,
+     "turnaje": 2000,
      "lkh_n": 66.5,
      "leg_n": 119,
      "zap_n": 47
@@ -857,7 +857,7 @@
      "kat": "C",
      "liga": "2. liga B",
      "legy": 30,
-     "turnaje": 1050,
+     "turnaje": 1500,
      "lkh_n": 26.4,
      "leg_n": 11,
      "zap_n": 5
@@ -1441,7 +1441,7 @@
      "kat": "C",
      "liga": "2. liga C",
      "legy": 60,
-     "turnaje": 6550,
+     "turnaje": 6900,
      "lkh_n": 38.9,
      "leg_n": 47,
      "zap_n": 18
@@ -1553,7 +1553,7 @@
      "kat": "D",
      "liga": "3. liga B",
      "legy": 116,
-     "turnaje": 30250,
+     "turnaje": 30350,
      "lkh_n": 52.3,
      "leg_n": 31,
      "zap_n": 13
