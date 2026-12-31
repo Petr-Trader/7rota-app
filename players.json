@@ -127,7 +127,7 @@
       "reg": "CZE063740",
       "h2h": {
         "Zbořil Karel": [
-          32,
+          33,
           12
         ],
         "Bajtek Jindřich": [
@@ -159,7 +159,7 @@
       "kat": "A",
       "lkh": 38.0,
       "legy": 97,
-      "turnaje": 22450,
+      "turnaje": 23050,
       "bt": 0.3,
       "bt_n": 392,
       "utkani": 22,
@@ -266,13 +266,13 @@
       "jmeno": "Zbořil Karel",
       "reg": "CZE057352",
       "h2h": {
+        "Schraml Petr": [
+          12,
+          33
+        ],
         "Bajtek Jindřich": [
           20,
           25
-        ],
-        "Schraml Petr": [
-          12,
-          32
         ],
         "Majerčin David": [
           14,
@@ -299,7 +299,7 @@
       "kat": "D",
       "lkh": 60.6,
       "legy": 126,
-      "turnaje": 23350,
+      "turnaje": 23750,
       "bt": 0.12,
       "bt_n": 430,
       "utkani": 16,
